@@ -1,0 +1,15 @@
+{
+  "name": "Possible CR",
+  "short_name": "Possible",
+  "description": "Ecosistema de software hecho en Costa Rica: Possible Studio, Possible Voice, Possible Music y Possible Video.",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    { "src": "/assets/possible-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/possible-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
