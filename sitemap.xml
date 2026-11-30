@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://possible-cr.vercel.app/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://possible-cr.vercel.app/"/>
+  </url>
+  <url>
+    <loc>https://possible-cr.vercel.app/ecosistema</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://possible-cr.vercel.app/ecosistema"/>
+  </url>
+  <url>
+    <loc>https://possible-cr.vercel.app/nosotros</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://possible-cr.vercel.app/nosotros"/>
+  </url>
+  <url>
+    <loc>https://possible-cr.vercel.app/contacto</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://possible-cr.vercel.app/contacto"/>
+  </url>
+</urlset>

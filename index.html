@@ -3,19 +3,34 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Possible — Software de alto rendimiento, al alcance de todos</title>
-  <meta name="description" content="Possible es un ecosistema de software creado en Costa Rica: Possible Studio, Possible Voice, Possible Music y Possible Video. Tecnología potente, estratégica y premium a un precio accesible para cualquier negocio.">
+  <title>Possible CR — Ecosistema de software hecho en Costa Rica</title>
+  <meta name="description" content="Possible CR es el ecosistema de software de Possible, hecho en Costa Rica: Possible Studio (webs, apps y sistemas), Possible Voice (voz gratis), Music y Video.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <meta name="author" content="Bernal Baltodano">
   <meta name="theme-color" content="#000000">
   <link rel="canonical" href="https://possible-cr.vercel.app/">
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/icon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/apple-icon.png">
+  <link rel="alternate" hreflang="es" href="https://possible-cr.vercel.app/">
+  <link rel="alternate" hreflang="x-default" href="https://possible-cr.vercel.app/">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
+  <link rel="icon" href="/favicon-96x96.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/icon.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-icon.png" sizes="180x180">
+  <link rel="manifest" href="/manifest.webmanifest">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Possible — Software de alto rendimiento, al alcance de todos">
-  <meta property="og:description" content="Un ecosistema de software premium hecho en Costa Rica: agencia, apps de voz, música y video.">
-  <meta property="og:image" content="https://possible-cr.vercel.app/assets/possible-icon-512.png">
+  <meta property="og:site_name" content="Possible CR">
+  <meta property="og:locale" content="es_CR">
+  <meta property="og:title" content="Possible CR — Ecosistema de software hecho en Costa Rica">
+  <meta property="og:description" content="Possible Studio, Possible Voice, Possible Music y Possible Video: software premium hecho en Costa Rica, a un precio accesible.">
+  <meta property="og:image" content="https://possible-cr.vercel.app/assets/og-possible.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo de Possible sobre fondo negro">
   <meta property="og:url" content="https://possible-cr.vercel.app/">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Possible CR — Ecosistema de software hecho en Costa Rica">
+  <meta name="twitter:description" content="Possible Studio, Possible Voice, Possible Music y Possible Video: software premium hecho en Costa Rica.">
+  <meta name="twitter:image" content="https://possible-cr.vercel.app/assets/og-possible.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -26,22 +41,75 @@
     { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" } }
   </script>
   <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=4">
+  <link rel="stylesheet" href="/styles.css?v=5">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    "name": "Possible",
-    "alternateName": ["Possible CR", "possible.cr"],
-    "url": "https://possible-cr.vercel.app/",
-    "logo": "https://possible-cr.vercel.app/assets/possible-icon-512.png",
-    "email": "contact.possible.cr@gmail.com",
-    "telephone": "+506 6203 7705",
-    "address": {"@type": "PostalAddress", "addressCountry": "CR"},
-    "sameAs": ["https://www.instagram.com/possible.cr/"],
-    "subOrganization": [
-      {"@type": "Organization", "name": "Possible Studio", "url": "https://possible-studio.vercel.app/"},
-      {"@type": "SoftwareApplication", "name": "Possible Voice", "url": "https://possiblevoice-app.vercel.app/", "applicationCategory": "CommunicationApplication"}
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://possible-cr.vercel.app/#organization",
+        "name": "Possible",
+        "alternateName": ["Possible CR", "possible.cr"],
+        "url": "https://possible-cr.vercel.app/",
+        "logo": {"@type": "ImageObject", "url": "https://possible-cr.vercel.app/assets/possible-icon-512.png", "width": 512, "height": 512},
+        "image": "https://possible-cr.vercel.app/assets/og-possible.png",
+        "description": "Ecosistema de software hecho en Costa Rica: Possible Studio, Possible Voice, Possible Music y Possible Video.",
+        "email": "contact.possible.cr@gmail.com",
+        "telephone": "+506 6203 7705",
+        "address": {"@type": "PostalAddress", "addressCountry": "CR"},
+        "areaServed": "CR",
+        "founder": {"@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano"},
+        "sameAs": ["https://www.instagram.com/possible.cr/"],
+        "subOrganization": {"@id": "https://possible-studio.vercel.app/#organization"},
+        "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "contact.possible.cr@gmail.com", "telephone": "+506 6203 7705", "availableLanguage": ["es", "en"]}
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://possible-cr.vercel.app/#website",
+        "name": "Possible CR",
+        "alternateName": ["Possible", "possible.cr"],
+        "url": "https://possible-cr.vercel.app/",
+        "inLanguage": "es",
+        "publisher": {"@id": "https://possible-cr.vercel.app/#organization"}
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://possible-cr.vercel.app/#webpage",
+        "url": "https://possible-cr.vercel.app/",
+        "name": "Possible CR — Ecosistema de software hecho en Costa Rica",
+        "description": "Possible CR es el ecosistema de software de Possible, hecho en Costa Rica: Possible Studio, Possible Voice, Possible Music y Possible Video.",
+        "inLanguage": "es",
+        "isPartOf": {"@id": "https://possible-cr.vercel.app/#website"},
+        "about": {"@id": "https://possible-cr.vercel.app/#organization"},
+        "primaryImageOfPage": "https://possible-cr.vercel.app/assets/og-possible.png"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://possible-studio.vercel.app/#organization",
+        "name": "Possible Studio",
+        "url": "https://possible-studio.vercel.app/",
+        "description": "Estudio de software de Costa Rica: páginas web, apps móviles, sistemas, CRM, POS y automatización de WhatsApp.",
+        "parentOrganization": {"@id": "https://possible-cr.vercel.app/#organization"}
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://possiblevoice-app.vercel.app/#app",
+        "name": "Possible Voice",
+        "url": "https://possiblevoice-app.vercel.app/es",
+        "applicationCategory": "CommunicationApplication",
+        "description": "App de salas de voz gratis para gamers: habla con tus amigos mientras juegas.",
+        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+        "publisher": {"@id": "https://possible-cr.vercel.app/#organization"}
+      },
+      {
+        "@type": "Person",
+        "@id": "https://bbaltodano-portafolio.vercel.app/#bernal-baltodano",
+        "name": "Bernal Baltodano",
+        "url": "https://bbaltodano-portafolio.vercel.app/",
+        "jobTitle": "Systems Engineer y Desarrollador Full Stack",
+        "sameAs": ["https://www.linkedin.com/in/bernal-baltodano", "https://github.com/bbaltodanodev-lang"]
+      }
     ]
   }
   </script>
@@ -51,25 +119,25 @@
 
   <header class="nav" id="nav">
     <div class="wrap nav__inner">
-      <a class="nav__brand" href="#inicio" aria-label="Possible, inicio">
+      <a class="nav__brand" href="/" aria-label="Possible CR, inicio">
         <img src="/assets/possible-logo-72.webp" alt="Possible" width="316" height="72" decoding="async">
       </a>
       <nav aria-label="Principal">
         <ul class="nav__links">
-          <li><a href="#ecosistema">Ecosistema</a></li>
-          <li><a href="#mision">Misión</a></li>
-          <li><a href="#como">Cómo trabajamos</a></li>
-          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="/ecosistema">Ecosistema</a></li>
+          <li><a href="/nosotros">Nosotros</a></li>
+          <li><a href="/nosotros#como">Cómo trabajamos</a></li>
+          <li><a href="/contacto">Contacto</a></li>
         </ul>
       </nav>
       <a class="btn btn--glow nav__cta" href="https://wa.me/50662037705?text=Hola%20Possible%2C%20quiero%20hablar%20de%20un%20proyecto" target="_blank" rel="noopener">Hablemos</a>
       <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil"><span></span><span></span></button>
     </div>
     <div class="nav__mobile" id="menu-movil" hidden>
-      <a href="#ecosistema">Ecosistema</a>
-      <a href="#mision">Misión</a>
-      <a href="#como">Cómo trabajamos</a>
-      <a href="#contacto">Contacto</a>
+      <a href="/ecosistema">Ecosistema</a>
+      <a href="/nosotros">Nosotros</a>
+      <a href="/nosotros#como">Cómo trabajamos</a>
+      <a href="/contacto">Contacto</a>
       <a class="btn btn--glow" href="https://wa.me/50662037705" target="_blank" rel="noopener">Hablemos</a>
     </div>
   </header>
@@ -80,10 +148,10 @@
       <canvas id="escena" aria-hidden="true"></canvas>
       <div class="hero__veil" aria-hidden="true"></div>
       <div class="wrap hero__content">
-        <h1 class="hero__title">Software de <span class="grad">nivel mundial</span>.<br>A un precio que sí es posible.</h1>
+        <h1 class="hero__title">Possible: software de <span class="grad">nivel mundial</span>.<br>A un precio que sí es posible.</h1>
         <p class="hero__lead">Possible crea tecnología potente, estratégica y premium para cualquier negocio: plataformas web, apps, sistemas y herramientas creativas con desempeño de primera, sin los costos ni la complejidad de siempre.</p>
         <div class="hero__actions">
-          <a class="btn btn--glow btn--lg" href="#ecosistema">Explorar el ecosistema</a>
+          <a class="btn btn--glow btn--lg" href="/ecosistema">Explorar el ecosistema</a>
           <a class="btn btn--ghost btn--lg" href="https://possible-studio.vercel.app/" target="_blank" rel="noopener">Crear mi proyecto →</a>
         </div>
         <ul class="hero__stats">
@@ -105,6 +173,7 @@
         <div class="about__text">
           <p>Possible es una marca de tecnología nacida en Costa Rica que reúne una agencia de desarrollo y una familia de aplicaciones propias. Todo lo que construimos comparte el mismo ADN: rendimiento, diseño cuidado al detalle y utilidad real para quien lo usa.</p>
           <p>No hacemos “software sencillo”. Hacemos software <strong>funcional y estratégico</strong>, pensado para que tu negocio venda más, trabaje mejor y se vea al nivel de las grandes marcas, con una experiencia clara para el usuario final.</p>
+          <p><a class="card__link" href="/nosotros">Conoce más sobre Possible →</a></p>
         </div>
       </div>
     </section>
@@ -114,7 +183,7 @@
       <div class="wrap">
         <p class="kicker">El ecosistema</p>
         <h2 class="h2">Cuatro productos. <span class="grad">Una sola visión.</span></h2>
-        <p class="lead">Cada producto de Possible resuelve un problema concreto, con la misma calidad de ingeniería y diseño.</p>
+        <p class="lead">Cada producto de Possible resuelve un problema concreto, con la misma calidad de ingeniería y diseño. <a class="card__link" href="/ecosistema">Ver el ecosistema completo →</a></p>
 
         <div class="eco">
           <article class="card tilt card--studio">
@@ -137,8 +206,8 @@
             </div>
             <h3>Possible Voice</h3>
             <p class="card__tag">Comunidades y salas de voz</p>
-            <p>Salas de voz en tiempo real, chat y comunidades para jugar, estudiar o conversar. Audio de baja latencia con una experiencia moderna, al estilo de las grandes plataformas.</p>
-            <a class="card__link" href="https://possiblevoice-app.vercel.app/" target="_blank" rel="noopener">Conocer Possible Voice →</a>
+            <p>La app gratis para hablar con tus amigos mientras juegan: salas de voz en tiempo real, chat y comunidades. Audio de baja latencia con una experiencia moderna, al estilo de las grandes plataformas.</p>
+            <a class="card__link" href="https://possiblevoice-app.vercel.app/es" target="_blank" rel="noopener">Conocer Possible Voice →</a>
           </article>
 
           <article class="card tilt card--music">
@@ -237,16 +306,26 @@
   <footer class="footer">
     <div class="wrap footer__grid">
       <div class="footer__brand">
-        <img src="/assets/possible-logo-72.webp" alt="Possible" width="316" height="72" decoding="async">
+        <img src="/assets/possible-logo-72.webp" alt="Possible" width="316" height="72" loading="lazy" decoding="async">
         <p>Software de alto rendimiento, al alcance de todos. Hecho en Costa Rica para el mundo.</p>
+      </div>
+      <div>
+        <h4>Possible CR</h4>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/ecosistema">Ecosistema</a></li>
+          <li><a href="/nosotros">Nosotros</a></li>
+          <li><a href="/contacto">Contacto</a></li>
+        </ul>
       </div>
       <div>
         <h4>Ecosistema</h4>
         <ul>
           <li><a href="https://possible-studio.vercel.app/" target="_blank" rel="noopener">Possible Studio</a></li>
-          <li><a href="https://possiblevoice-app.vercel.app/" target="_blank" rel="noopener">Possible Voice</a></li>
-          <li><a href="#ecosistema">Possible Music <small>(próximamente)</small></a></li>
-          <li><a href="#ecosistema">Possible Video <small>(próximamente)</small></a></li>
+          <li><a href="https://possiblevoice-app.vercel.app/es" target="_blank" rel="noopener">Possible Voice</a></li>
+          <li><a href="https://possiblevoice-app.vercel.app/es/downloads" target="_blank" rel="noopener">Descargar Possible Voice</a></li>
+          <li><a href="/ecosistema#music">Possible Music <small>(próximamente)</small></a></li>
+          <li><a href="/ecosistema#video">Possible Video <small>(próximamente)</small></a></li>
         </ul>
       </div>
       <div>
@@ -266,8 +345,8 @@
       </div>
     </div>
     <div class="wrap footer__bottom">
-      <span>© <span id="anio">2026</span> Possible · Costa Rica</span>
-      <span>possible.cr</span>
+      <span>© <span id="anio">2026</span> Possible CR · Costa Rica</span>
+      <span>Creado por <a href="https://bbaltodano-portafolio.vercel.app/" target="_blank" rel="noopener">Bernal Baltodano</a></span>
     </div>
   </footer>
 
