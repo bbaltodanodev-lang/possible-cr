@@ -1,15 +1,139 @@
 {
   "cleanUrls": true,
   "headers": [
-    { "source": "/assets/(.*)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }] },
-    { "source": "/(.*)", "headers": [
-      { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'sha256-qZzaE6NMbFy+SALQxxpa0KB7MpqQHmW0YRNgPj/q+V8='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests" },
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "X-Frame-Options", "value": "DENY" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-      { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()" },
-      { "key": "Cross-Origin-Opener-Policy", "value": "same-origin" },
-      { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" }
-    ] }
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'sha256-qZzaE6NMbFy+SALQxxpa0KB7MpqQHmW0YRNgPj/q+V8='; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/crm",
+      "destination": "https://possible-studio.vercel.app/crm",
+      "permanent": true
+    },
+    {
+      "source": "/pos",
+      "destination": "https://possible-studio.vercel.app/pos",
+      "permanent": true
+    },
+    {
+      "source": "/sistemas",
+      "destination": "https://possible-studio.vercel.app/sistemas",
+      "permanent": true
+    },
+    {
+      "source": "/paginas-web",
+      "destination": "https://possible-studio.vercel.app/paginas-web",
+      "permanent": true
+    },
+    {
+      "source": "/apps-moviles",
+      "destination": "https://possible-studio.vercel.app/apps-moviles",
+      "permanent": true
+    },
+    {
+      "source": "/automatizacion-whatsapp",
+      "destination": "https://possible-studio.vercel.app/automatizacion-whatsapp",
+      "permanent": true
+    },
+    {
+      "source": "/soporte",
+      "destination": "https://possible-studio.vercel.app/soporte",
+      "permanent": true
+    },
+    {
+      "source": "/privacidad",
+      "destination": "https://possible-studio.vercel.app/privacidad",
+      "permanent": true
+    },
+    {
+      "source": "/terminos",
+      "destination": "https://possible-studio.vercel.app/terminos",
+      "permanent": true
+    },
+    {
+      "source": "/crm/:path*",
+      "destination": "https://possible-studio.vercel.app/crm/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/pos/:path*",
+      "destination": "https://possible-studio.vercel.app/pos/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/sistemas/:path*",
+      "destination": "https://possible-studio.vercel.app/sistemas/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/paginas-web/:path*",
+      "destination": "https://possible-studio.vercel.app/paginas-web/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/apps-moviles/:path*",
+      "destination": "https://possible-studio.vercel.app/apps-moviles/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/automatizacion-whatsapp/:path*",
+      "destination": "https://possible-studio.vercel.app/automatizacion-whatsapp/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/soporte/:path*",
+      "destination": "https://possible-studio.vercel.app/soporte/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/privacidad/:path*",
+      "destination": "https://possible-studio.vercel.app/privacidad/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/terminos/:path*",
+      "destination": "https://possible-studio.vercel.app/terminos/:path*",
+      "permanent": true
+    }
   ]
 }
